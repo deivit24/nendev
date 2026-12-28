@@ -1,13 +1,13 @@
 import "./style.css";
 import van from "vanjs-core";
+import { Nav, Hero, Projects, Connect, Footer } from "./components/sections.js";
+import { Process } from "./components/process.js";
 
-const { div, h1 } = van.tags;
-const app = document.querySelector("#app");
+const { main } = van.tags;
 
-const Main = () => {
-  return div(
-    h1("nendev")
-  );
-};
-
-van.add(app, Main());
+van.add(
+  document.querySelector("#app"),
+  Nav(),
+  main(Hero(), Process(), Projects(), Connect()),
+  Footer()
+);
