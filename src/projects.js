@@ -18,6 +18,12 @@ export const PROJECTS = [
     links: [{ label: "View code", href: `${GH}/python-steam-api` }],
   },
   {
+    name: "github-grader",
+    summary: "Scores a GitHub profile against a hiring rubric, with evidence for every point awarded.",
+    stack: "Python, GitHub GraphQL API, LiteLLM",
+    links: [{ label: "View code", href: `${GH}/github-grader` }],
+  },
+  {
     name: "FastAPI AI chat template",
     placeholder: true,
     summary: "A cookiecutter template for starting your own AI chat app. A fuller write-up is on the way.",

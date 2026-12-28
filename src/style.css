@@ -87,7 +87,7 @@ section { padding: 5rem 0; border-top: 1px solid var(--line); scroll-margin-top:
 .lead { margin: -0.75rem 0 2rem; }
 
 /* Projects */
-.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
 article { display: flex; flex-direction: column; padding: 1.5rem; background: var(--raised); border: 1px solid var(--line); border-radius: 6px; overflow-wrap: anywhere; }
 article.placeholder { background: none; border-style: dashed; }
 .stack { font-size: 0.85rem; margin-top: auto; padding-top: 0.5rem; }
